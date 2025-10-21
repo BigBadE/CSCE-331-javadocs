@@ -85,10 +85,17 @@ loadScripts(document, 'script');</script>
 </div>
 </div>
 <section class="class-description" id="class-description">
+<dl class="notes">
+<dt>Record Components:</dt>
+<dd><code><span id="param-ingredient">ingredient</span></code> - The ingredient used</dd>
+<dd><code><span id="param-amount">amount</span></code> - The amount of that ingredient used</dd>
+<dd><code><span id="param-amountProduced">amountProduced</span></code> - The amount produced</dd>
+</dl>
 <hr>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public record </span><span class="element-name type-name-label">RecipeComponent</span>(<a href="Ingredient.html" title="class in backend">Ingredient</a>&nbsp;ingredient, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a>&nbsp;amount, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a>&nbsp;amountProduced)
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Record.html" title="class or interface in java.lang" class="external-link">Record</a></span></div>
+<div class="block">A component of a recipe</div>
 </div>
 </section>
 <section class="summary">
@@ -133,12 +140,12 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#amount()" class="member-name-link">amount</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>amount</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-amount"><code>amount</code></a> record component.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#amountProduced()" class="member-name-link">amountProduced</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>amountProduced</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-amountProduced"><code>amountProduced</code></a> record component.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#equals(java.lang.Object)" class="member-name-link">equals</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;o)</code></div>
@@ -153,7 +160,7 @@ loadScripts(document, 'script');</script>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Ingredient.html" title="class in backend">Ingredient</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#ingredient()" class="member-name-link">ingredient</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Returns the value of the <code>ingredient</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-ingredient"><code>ingredient</code></a> record component.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>@NotNull <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#toString()" class="member-name-link">toString</a>()</code></div>
@@ -218,9 +225,9 @@ loadScripts(document, 'script');</script>
 <div class="block">Creates an instance of a <code>RecipeComponent</code> record class.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>ingredient</code> - the value for the <code>ingredient</code> record component</dd>
-<dd><code>amount</code> - the value for the <code>amount</code> record component</dd>
-<dd><code>amountProduced</code> - the value for the <code>amountProduced</code> record component</dd>
+<dd><code>ingredient</code> - the value for the <a href="#param-ingredient"><code>ingredient</code></a> record component</dd>
+<dd><code>amount</code> - the value for the <a href="#param-amount"><code>amount</code></a> record component</dd>
+<dd><code>amountProduced</code> - the value for the <a href="#param-amountProduced"><code>amountProduced</code></a> record component</dd>
 </dl>
 </div>
 </section>
@@ -286,10 +293,10 @@ loadScripts(document, 'script');</script>
 <h3>ingredient</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Ingredient.html" title="class in backend">Ingredient</a></span>&nbsp;<span class="element-name">ingredient</span>()</div>
-<div class="block">Returns the value of the <code>ingredient</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-ingredient"><code>ingredient</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>ingredient</code> record component</dd>
+<dd>the value of the <a href="#param-ingredient"><code>ingredient</code></a> record component</dd>
 </dl>
 </div>
 </section>
@@ -299,10 +306,10 @@ loadScripts(document, 'script');</script>
 <h3>amount</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a></span>&nbsp;<span class="element-name">amount</span>()</div>
-<div class="block">Returns the value of the <code>amount</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-amount"><code>amount</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>amount</code> record component</dd>
+<dd>the value of the <a href="#param-amount"><code>amount</code></a> record component</dd>
 </dl>
 </div>
 </section>
@@ -312,10 +319,10 @@ loadScripts(document, 'script');</script>
 <h3>amountProduced</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Double.html" title="class or interface in java.lang" class="external-link">Double</a></span>&nbsp;<span class="element-name">amountProduced</span>()</div>
-<div class="block">Returns the value of the <code>amountProduced</code> record component.</div>
+<div class="block">Returns the value of the <a href="#param-amountProduced"><code>amountProduced</code></a> record component.</div>
 <dl class="notes">
 <dt>Returns:</dt>
-<dd>the value of the <code>amountProduced</code> record component</dd>
+<dd>the value of the <a href="#param-amountProduced"><code>amountProduced</code></a> record component</dd>
 </dl>
 </div>
 </section>
